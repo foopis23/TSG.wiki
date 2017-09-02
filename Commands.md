@@ -9,7 +9,7 @@ Inventory - Display player's Inventory
 ___
 Attack - Can only be used in combat. Allows the player to attack thot with current weapon
 ___
-Go - To use type Go (North or n, South or s, East or e, West or w). Can only be used outside of combat. Allows player to travel between rooms
+Go - To use type Go (North or no, South or so, East or ea, West or we). Can only be used outside of combat. Allows player to travel between rooms
 ___
 RoomAction - Uses room action. For example the player enters a room with a treasure chest. RoomAction will open the treasure chest
 ___
