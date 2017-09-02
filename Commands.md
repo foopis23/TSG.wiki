@@ -1,3 +1,4 @@
 # Commands
-+ Help
-+ Clear
++ ### Help # asdf
+
++ ### Clear
