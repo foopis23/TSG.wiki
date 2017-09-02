@@ -1,3 +1,3 @@
 # Commands
-*+ Help
-*+ Clear
++ Help
++ Clear
